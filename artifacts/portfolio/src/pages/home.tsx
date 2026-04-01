@@ -3,6 +3,8 @@ import { motion } from "framer-motion";
 import { ArrowRight, Mail, GitMerge, FileVideo, Users, ExternalLink, Zap, Terminal, Code2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import PipelineModal from "@/components/PipelineModal";
+import ParticleCanvas from "@/components/ParticleCanvas";
+import ContactForm from "@/components/ContactForm";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 30 },
@@ -47,12 +49,13 @@ export default function Home() {
       </div>
 
       {/* Hero */}
-      <section className="relative min-h-[88vh] flex flex-col items-center justify-center py-16 px-5">
+      <section className="relative min-h-[88vh] flex flex-col items-center justify-center py-16 px-5 overflow-hidden">
+        <ParticleCanvas />
         <motion.div
           initial="hidden"
           animate="visible"
           variants={staggerContainer}
-          className="max-w-4xl mx-auto text-center z-10"
+          className="relative z-10 max-w-4xl mx-auto text-center"
         >
           <motion.div variants={fadeInUp} className="mb-6 inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-black text-white text-xs font-medium tracking-widest font-mono uppercase">
             <Zap className="w-3 h-3 flex-shrink-0" />
@@ -228,6 +231,9 @@ export default function Home() {
           </motion.div>
         </div>
       </section>
+
+      {/* Contact Form */}
+      <ContactForm />
 
       {/* Footer CTA */}
       <section className="py-20 px-5 text-center bg-white">
