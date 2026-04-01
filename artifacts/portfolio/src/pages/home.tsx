@@ -92,7 +92,7 @@ export default function Home() {
           {/* Social proof */}
           <motion.div variants={fadeInUp} className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-6 sm:gap-10">
             {[
-              { icon: "⚡", label: "Workflows delivered from 48hrs" },
+              { icon: "⚡", label: "Workflows delivered in 48hrs" },
               { icon: "🔒", label: "100% satisfaction guaranteed" },
               { icon: "🌍", label: "Clients across UK & Europe" },
             ].map((item, i) => (
