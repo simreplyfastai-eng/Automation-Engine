@@ -140,15 +140,41 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.08, duration: 0.4 }}
-                className="group p-7 bg-black border border-black transition-colors duration-300"
+                className={`group p-7 transition-colors duration-300 ${i % 2 === 0 ? "bg-black border border-black" : "bg-[#F5F5F5] border border-gray-200"}`}
               >
-                <service.icon className="w-8 h-8 text-white mb-5" strokeWidth={1.5} />
-                <h3 className="text-lg font-bold mb-2 font-display text-white">{service.title}</h3>
-                <p className="text-gray-400 leading-relaxed text-sm">{service.desc}</p>
+                <service.icon className={`w-8 h-8 mb-5 ${i % 2 === 0 ? "text-white" : "text-black"}`} strokeWidth={1.5} />
+                <h3 className={`text-lg font-bold mb-2 font-display ${i % 2 === 0 ? "text-white" : "text-black"}`}>{service.title}</h3>
+                <p className={`leading-relaxed text-sm ${i % 2 === 0 ? "text-gray-400" : "text-gray-500"}`}>{service.desc}</p>
               </motion.div>
             ))}
           </div>
         </div>
+      </section>
+
+      {/* Stats Strip */}
+      <section className="bg-black py-12 px-5">
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5, ease: "easeOut" }}
+          className="max-w-5xl mx-auto grid grid-cols-2 lg:grid-cols-4"
+        >
+          {[
+            { value: "10+",  label: "Projects Delivered" },
+            { value: "48hr", label: "Average Turnaround" },
+            { value: "100%", label: "Client Satisfaction" },
+            { value: "2+",   label: "Years Building Automations" },
+          ].map((stat, i) => (
+            <div
+              key={i}
+              className={`flex flex-col items-center justify-center py-8 px-6 text-center ${i % 2 === 0 ? "border-r border-white/20" : ""} ${i !== 3 ? "lg:border-r border-white/20" : ""}`}
+            >
+              <span className="text-4xl md:text-5xl font-bold text-white font-display tracking-tight">{stat.value}</span>
+              <span className="mt-2 text-xs text-gray-400 font-mono uppercase tracking-widest">{stat.label}</span>
+            </div>
+          ))}
+        </motion.div>
       </section>
 
       {/* Case Studies */}
