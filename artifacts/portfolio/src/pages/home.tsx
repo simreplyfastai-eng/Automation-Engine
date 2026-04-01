@@ -28,6 +28,18 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-white text-foreground overflow-x-hidden font-sans">
 
+      {/* Marquee Banner */}
+      <div className="w-full bg-black text-white py-2.5 overflow-hidden">
+        <div className="flex whitespace-nowrap animate-marquee">
+          {Array.from({ length: 8 }).map((_, i) => (
+            <span key={i} className="inline-flex items-center gap-6 text-xs font-mono tracking-widest uppercase px-8">
+              <span>Join businesses already saving 10+ hours a week with automation</span>
+              <span className="text-gray-500">◆</span>
+            </span>
+          ))}
+        </div>
+      </div>
+
       {/* Hero Section */}
       <section className="relative min-h-[95vh] flex flex-col items-center justify-center pt-20 pb-32 px-6">
         <motion.div
@@ -216,7 +228,6 @@ export default function Home() {
               <ArrowRight className="w-6 h-6 ml-3" />
             </a>
           </Button>
-          <p className="mt-8 text-sm text-gray-400">Join businesses already saving 10+ hours a week with automation.</p>
         </motion.div>
       </section>
 
