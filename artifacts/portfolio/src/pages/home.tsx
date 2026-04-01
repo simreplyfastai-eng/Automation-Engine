@@ -39,6 +39,7 @@ export default function Home() {
           <motion.div variants={fadeInUp} className="mb-8 inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-black text-white text-xs font-medium tracking-widest font-mono uppercase">
             <Zap className="w-3 h-3" />
             <span>Available for new projects</span>
+            <span className="ml-1 px-2 py-0.5 rounded-full bg-white text-black text-[10px] font-semibold tracking-wide normal-case">2 spots left this month</span>
           </motion.div>
 
           <motion.h1 variants={fadeInUp} className="text-5xl md:text-7xl lg:text-[5.5rem] font-bold tracking-tighter mb-8 leading-[1.05] font-display text-black">
@@ -69,6 +70,20 @@ export default function Home() {
                 <ExternalLink className="w-4 h-4 ml-2 opacity-60" />
               </a>
             </Button>
+          </motion.div>
+
+          {/* Social proof bar */}
+          <motion.div variants={fadeInUp} className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-6 sm:gap-10">
+            {[
+              { icon: "⚡", label: "Workflows delivered from 48hrs" },
+              { icon: "🔒", label: "100% satisfaction guaranteed" },
+              { icon: "🌍", label: "Clients across UK & Europe" },
+            ].map((item, i) => (
+              <div key={i} className="flex items-center gap-2 text-sm text-gray-500">
+                <span className="text-base leading-none">{item.icon}</span>
+                <span>{item.label}</span>
+              </div>
+            ))}
           </motion.div>
         </motion.div>
       </section>
@@ -201,6 +216,7 @@ export default function Home() {
               <ArrowRight className="w-6 h-6 ml-3" />
             </a>
           </Button>
+          <p className="mt-8 text-sm text-gray-400">Join businesses already saving 10+ hours a week with automation.</p>
         </motion.div>
       </section>
 
