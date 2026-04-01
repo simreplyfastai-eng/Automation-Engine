@@ -267,25 +267,15 @@ export default function Home() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, ease: "easeOut" }}
-            className="flex flex-col sm:flex-row gap-8 items-start"
+            className="border-l-4 border-black pl-6 py-1"
           >
-            {/* Profile photo placeholder */}
-            <div className="flex-shrink-0">
-              <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-gray-300 border-2 border-gray-200 overflow-hidden flex items-center justify-center">
-                <svg viewBox="0 0 80 80" className="w-full h-full text-gray-400" fill="currentColor">
-                  <circle cx="40" cy="30" r="16" />
-                  <ellipse cx="40" cy="70" rx="26" ry="18" />
-                </svg>
-              </div>
-            </div>
-
-            {/* Text */}
-            <div className="pl-0 sm:pl-2 border-l-0 sm:border-l-4 sm:border-black py-1">
-              <h2 className="text-xs font-bold mb-4 text-gray-400 font-mono tracking-widest uppercase">About</h2>
-              <p className="text-base md:text-lg leading-[1.7] text-gray-600 font-medium">
-                <span className="text-black">I'm an automation specialist focused on building reliable, scalable systems using n8n, AI integrations, and custom APIs.</span> Whether you need to automate your inbox, repurpose content at scale, or build a full lead gen engine — I design workflows that run 24/7 without babysitting. Based remotely, working with clients worldwide.
-              </p>
-            </div>
+            <h2 className="text-xs font-bold mb-4 text-gray-400 font-mono tracking-widest uppercase">About</h2>
+            <p className="text-base md:text-lg leading-[1.7] text-black font-semibold mb-4">
+              I'm an automation specialist focused on building reliable, scalable systems using n8n, AI integrations, and custom APIs.
+            </p>
+            <p className="text-base md:text-lg leading-[1.7] text-gray-500 font-medium">
+              Whether you need to automate your inbox, repurpose content at scale, or build a full lead gen engine — I design workflows that run 24/7 without babysitting. Based remotely, working with clients worldwide.
+            </p>
           </motion.div>
         </div>
       </section>
