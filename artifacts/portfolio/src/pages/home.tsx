@@ -201,6 +201,30 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Footer CTA */}
+      <section className="py-20 px-5 text-center bg-white">
+        <motion.div
+          initial={{ opacity: 0, scale: 0.97 }}
+          whileInView={{ opacity: 1, scale: 1 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, ease: "easeOut" }}
+          className="max-w-3xl mx-auto"
+        >
+          <h2 className="text-4xl md:text-6xl font-bold mb-4 font-display tracking-tight text-black">Ready to automate your business?</h2>
+          <p className="text-gray-400 mb-8 text-base">Most clients see results within the first week.</p>
+          <Button
+            size="lg"
+            className="h-14 px-10 text-lg bg-black hover:bg-gray-800 text-white font-bold rounded-none transition-all duration-200"
+            asChild
+          >
+            <a href="https://www.fiverr.com" target="_blank" rel="noopener noreferrer">
+              Hire Me on Fiverr
+              <ArrowRight className="w-5 h-5 ml-3" />
+            </a>
+          </Button>
+        </motion.div>
+      </section>
+
       {/* About */}
       <section className="py-16 px-5 bg-[#F5F5F5] border-y border-gray-200">
         <div className="max-w-4xl mx-auto">
@@ -234,30 +258,6 @@ export default function Home() {
 
       {/* Contact Form */}
       <ContactForm />
-
-      {/* Footer CTA */}
-      <section className="py-20 px-5 text-center bg-white">
-        <motion.div
-          initial={{ opacity: 0, scale: 0.97 }}
-          whileInView={{ opacity: 1, scale: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, ease: "easeOut" }}
-          className="max-w-3xl mx-auto"
-        >
-          <h2 className="text-4xl md:text-6xl font-bold mb-4 font-display tracking-tight text-black">Ready to automate your business?</h2>
-          <p className="text-gray-400 mb-8 text-base">Most clients see results within the first week.</p>
-          <Button
-            size="lg"
-            className="h-14 px-10 text-lg bg-black hover:bg-gray-800 text-white font-bold rounded-none transition-all duration-200"
-            asChild
-          >
-            <a href="https://www.fiverr.com" target="_blank" rel="noopener noreferrer">
-              Hire Me on Fiverr
-              <ArrowRight className="w-5 h-5 ml-3" />
-            </a>
-          </Button>
-        </motion.div>
-      </section>
 
       <footer className="py-6 px-5 text-center text-xs font-mono text-gray-400 border-t border-gray-200 bg-white">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-3">
