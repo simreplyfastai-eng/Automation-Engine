@@ -140,11 +140,11 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.08, duration: 0.4 }}
-                className="group p-7 bg-[#F5F5F5] border border-gray-200 hover:border-black transition-colors duration-300"
+                className="group p-7 bg-black border border-black transition-colors duration-300"
               >
-                <service.icon className="w-8 h-8 text-black mb-5" strokeWidth={1.5} />
-                <h3 className="text-lg font-bold mb-2 font-display text-black">{service.title}</h3>
-                <p className="text-gray-500 leading-relaxed text-sm">{service.desc}</p>
+                <service.icon className="w-8 h-8 text-white mb-5" strokeWidth={1.5} />
+                <h3 className="text-lg font-bold mb-2 font-display text-white">{service.title}</h3>
+                <p className="text-gray-400 leading-relaxed text-sm">{service.desc}</p>
               </motion.div>
             ))}
           </div>
