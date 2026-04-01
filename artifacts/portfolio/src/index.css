@@ -115,6 +115,19 @@
   animation: marquee 40s linear infinite;
 }
 
+@keyframes hero-glow {
+  0%, 100% { opacity: 0.5; transform: scale(1); }
+  50%       { opacity: 1;   transform: scale(1.08); }
+}
+
+.animate-hero-glow {
+  animation: hero-glow 5s ease-in-out infinite;
+}
+
+.bg-gradient-radial {
+  background: radial-gradient(ellipse at center, rgba(180,180,180,0.35) 0%, rgba(210,210,210,0.15) 45%, transparent 75%);
+}
+
 @layer base {
   * {
     @apply border-border;

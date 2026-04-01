@@ -64,9 +64,12 @@ export default function Home() {
             <span className="ml-1 px-2 py-0.5 rounded-full bg-white text-black text-[10px] font-semibold tracking-wide normal-case">2 spots left this month</span>
           </motion.div>
 
-          <motion.h1 variants={fadeInUp} className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tighter mb-6 leading-[1.08] font-display text-black">
-            Automation That Works While You Sleep
-          </motion.h1>
+          <motion.div variants={fadeInUp} className="relative mb-6">
+            <div className="absolute inset-0 -inset-x-16 -inset-y-8 animate-hero-glow rounded-3xl blur-3xl bg-gradient-radial pointer-events-none" />
+            <h1 className="relative text-5xl md:text-6xl lg:text-7xl font-bold tracking-tighter leading-[1.08] font-display text-black">
+              Automation That Works While You Sleep
+            </h1>
+          </motion.div>
 
           <motion.p variants={fadeInUp} className="text-lg md:text-xl text-gray-500 mb-10 max-w-2xl mx-auto leading-relaxed">
             I build AI-powered workflows and n8n systems for businesses ready to scale.
@@ -255,30 +258,6 @@ export default function Home() {
 
       {/* Testimonials */}
       <TestimonialsCarousel />
-
-      {/* Footer CTA */}
-      <section className="py-20 px-5 text-center bg-white">
-        <motion.div
-          initial={{ opacity: 0, scale: 0.97 }}
-          whileInView={{ opacity: 1, scale: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, ease: "easeOut" }}
-          className="max-w-3xl mx-auto"
-        >
-          <h2 className="text-4xl md:text-6xl font-bold mb-4 font-display tracking-tight text-black">Ready to automate your business?</h2>
-          <p className="text-gray-400 mb-8 text-base">Most clients see results within the first week.</p>
-          <Button
-            size="lg"
-            className="h-14 px-10 text-lg bg-black hover:bg-gray-800 text-white font-bold rounded-none transition-all duration-200"
-            asChild
-          >
-            <a href="https://www.fiverr.com" target="_blank" rel="noopener noreferrer">
-              Hire Me on Fiverr
-              <ArrowRight className="w-5 h-5 ml-3" />
-            </a>
-          </Button>
-        </motion.div>
-      </section>
 
       {/* About */}
       <section className="py-16 px-5 bg-[#F5F5F5] border-y border-gray-200">
