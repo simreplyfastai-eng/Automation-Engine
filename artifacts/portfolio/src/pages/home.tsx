@@ -1,7 +1,8 @@
-import React, { useRef } from "react";
+import React, { useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowRight, Mail, GitMerge, FileVideo, Users, ExternalLink, Zap, Terminal, Code2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import PipelineModal from "@/components/PipelineModal";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 40 },
@@ -20,6 +21,7 @@ const staggerContainer = {
 
 export default function Home() {
   const portfolioRef = useRef<HTMLDivElement>(null);
+  const [activeProject, setActiveProject] = useState<string | null>(null);
 
   const scrollToPortfolio = () => {
     portfolioRef.current?.scrollIntoView({ behavior: "smooth" });
@@ -181,9 +183,12 @@ export default function Home() {
                   <h3 className="text-2xl font-bold mb-4 font-display tracking-tight text-black">{project.title}</h3>
                   <p className="text-gray-500 leading-relaxed">{project.desc}</p>
                 </div>
-                <div className="mt-8 flex items-center text-sm font-semibold text-gray-400 group-hover:text-black transition-colors uppercase tracking-wider">
+                <button
+                  onClick={() => setActiveProject(project.title)}
+                  className="mt-8 flex items-center text-sm font-semibold text-gray-400 group-hover:text-black transition-colors uppercase tracking-wider"
+                >
                   View Pipeline <ArrowRight className="w-4 h-4 ml-3 group-hover:translate-x-2 transition-transform duration-300" />
-                </div>
+                </button>
               </motion.div>
             ))}
           </div>
@@ -243,6 +248,8 @@ export default function Home() {
           </p>
         </div>
       </footer>
+
+      <PipelineModal projectTitle={activeProject} onClose={() => setActiveProject(null)} />
     </div>
   );
 }
