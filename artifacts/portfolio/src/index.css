@@ -111,6 +111,10 @@
   animation: marquee 20s linear infinite;
 }
 
+.animate-marquee-slow {
+  animation: marquee 40s linear infinite;
+}
+
 @layer base {
   * {
     @apply border-border;

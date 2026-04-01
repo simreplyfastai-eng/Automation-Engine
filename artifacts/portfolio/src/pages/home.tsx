@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import PipelineModal from "@/components/PipelineModal";
 import ParticleCanvas from "@/components/ParticleCanvas";
 import ContactForm from "@/components/ContactForm";
+import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 30 },
@@ -231,11 +232,11 @@ export default function Home() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, ease: "easeOut" }}
-            className="mt-14 pt-10 border-t border-gray-200"
+            className="mt-14 pt-10 border-t border-gray-200 text-center"
           >
             <h3 className="text-xl font-bold font-display text-black mb-1">Custom Workflows Available</h3>
             <p className="text-sm text-gray-400 mb-6">Don't see what you need? I build fully bespoke automation systems tailored to your business.</p>
-            <div className="flex flex-wrap gap-3 mb-6">
+            <div className="flex flex-wrap justify-center gap-3 mb-6">
               {["CRM Automation", "WhatsApp Bots", "Booking Systems", "AI Voice Agents", "Social Media Automation", "Custom API Integrations"].map((tag) => (
                 <span key={tag} className="px-4 py-2 bg-black text-white text-sm font-medium rounded-full">{tag}</span>
               ))}
@@ -251,6 +252,9 @@ export default function Home() {
 
         </div>
       </section>
+
+      {/* Testimonials */}
+      <TestimonialsCarousel />
 
       {/* Footer CTA */}
       <section className="py-20 px-5 text-center bg-white">

@@ -1,0 +1,12 @@
+Add a reviews/testimonials section below the Case Studies section. Title: "What Clients Say" with a short grey subtitle: "Trusted by businesses across the UK."
+Create an auto-scrolling carousel that slides slowly and continuously to the left on a loop — no pause, no buttons, just smooth infinite scroll. Duplicate the cards so it loops seamlessly.
+5 review cards:
+
+⭐⭐⭐⭐⭐ — "Sim built us an email automation system that saved us hours every single week. Replies go out instantly and we never miss an enquiry now. Genuinely impressive work." — Sarah M., Aesthetics Clinic Owner
+⭐⭐⭐⭐⭐ — "Our lead gen workflow went from manual spreadsheets to fully automated in 48 hours. The ROI was immediate. Would recommend to any business serious about scaling." — James T., Marketing Agency
+⭐⭐⭐⭐⭐ — "We had no idea how much time we were wasting on repetitive tasks. The n8n workflow Sim built runs silently in the background and everything just works." — Priya K., E-commerce Brand
+⭐⭐⭐⭐⭐ — "Fast, professional and knows exactly what he's doing. Delivered ahead of schedule and the system hasn't had a single issue since launch." — Daniel R., Dental Practice Manager
+⭐⭐⭐⭐⭐ — "The content repurposing pipeline has completely transformed how we distribute video content. What used to take a full day now takes zero effort." — Marcus L., Content Agency
+
+Each card: white background, black border, rounded corners, star rating in gold/yellow, review text in dark grey, name and business type in small black bold at the bottom. Cards should be fixed width and not stretch. The carousel should have a fade-out gradient on the left and right edges so cards disappear smoothly at the sides.
+Also fix the hero section — add an animated particle network canvas behind the hero content. Small white dots connected by thin lines, slowly moving and connecting/disconnecting. Very subtle, low opacity (10-15%) so it doesn't overpower the white background and black text. Use a canvas element positioned absolutely behind the hero content. The animation should loop infinitely and feel calm and techy, like a high-end SaaS landing page.
