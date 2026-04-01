@@ -140,11 +140,11 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.08, duration: 0.4 }}
-                className={`group p-7 transition-colors duration-300 ${i % 2 === 0 ? "bg-black border border-black" : "bg-[#F5F5F5] border border-gray-200"}`}
+                className="group p-7 bg-black border border-black transition-colors duration-300"
               >
-                <service.icon className={`w-8 h-8 mb-5 ${i % 2 === 0 ? "text-white" : "text-black"}`} strokeWidth={1.5} />
-                <h3 className={`text-lg font-bold mb-2 font-display ${i % 2 === 0 ? "text-white" : "text-black"}`}>{service.title}</h3>
-                <p className={`leading-relaxed text-sm ${i % 2 === 0 ? "text-gray-400" : "text-gray-500"}`}>{service.desc}</p>
+                <service.icon className="w-8 h-8 mb-5 text-white" strokeWidth={1.5} />
+                <h3 className="text-lg font-bold mb-2 font-display text-white">{service.title}</h3>
+                <p className="leading-relaxed text-sm text-gray-400">{service.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -203,7 +203,7 @@ export default function Home() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.08, duration: 0.4 }}
-                className="group flex flex-col justify-between p-8 bg-[#F5F5F5] border border-gray-200 hover:border-black transition-all duration-300 min-h-[300px] cursor-pointer"
+                className="group flex flex-col justify-between p-8 bg-white border border-black hover:shadow-[4px_4px_0px_0px_rgba(0,0,0,0.12)] transition-all duration-300 min-h-[300px] cursor-pointer"
               >
                 <div>
                   <div className="flex justify-between items-start mb-6">
@@ -224,6 +224,31 @@ export default function Home() {
               </motion.div>
             ))}
           </div>
+
+          {/* Custom Workflows */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5, ease: "easeOut" }}
+            className="mt-14 pt-10 border-t border-gray-200"
+          >
+            <h3 className="text-xl font-bold font-display text-black mb-1">Custom Workflows Available</h3>
+            <p className="text-sm text-gray-400 mb-6">Don't see what you need? I build fully bespoke automation systems tailored to your business.</p>
+            <div className="flex flex-wrap gap-3 mb-6">
+              {["CRM Automation", "WhatsApp Bots", "Booking Systems", "AI Voice Agents", "Social Media Automation", "Custom API Integrations"].map((tag) => (
+                <span key={tag} className="px-4 py-2 bg-black text-white text-sm font-medium rounded-full">{tag}</span>
+              ))}
+            </div>
+            <a
+              href="#contact"
+              onClick={(e) => { e.preventDefault(); document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" }); }}
+              className="text-sm text-gray-500 hover:text-black transition-colors duration-200 font-medium"
+            >
+              Have something else in mind? → Get in touch
+            </a>
+          </motion.div>
+
         </div>
       </section>
 
@@ -283,7 +308,9 @@ export default function Home() {
       </section>
 
       {/* Contact Form */}
-      <ContactForm />
+      <div id="contact">
+        <ContactForm />
+      </div>
 
       <footer className="py-6 px-5 text-center text-xs font-mono text-gray-400 border-t border-gray-200 bg-white">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-3">
